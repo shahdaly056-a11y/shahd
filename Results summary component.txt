@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel="Hanken Grotesk" href="(https://fonts.google.com/specimen/Hanken+Grotesk)">
+    <title> Result summary component </title>
+    <link rel='stylesheet' href='main.css'>
+</head>
+<body>
+    <div class="card">
+        <div class="card 1">
+            <h3> Your Result </h3>
+            <div class="c">
+            <h1>76</h1>
+            <h6> of 100 </h6>
+            </div>
+            <p> Great </p>
+            <h5> You scored higher than 65% of the people who have taken these tests </h5>
+        </div>
+        <div class="card 2">
+            <h2> Summary</h2>
+            <table>
+                 <tbody>
+                    <tr>
+                        <td>
+                            <img src="./images/icon-reaction.svg" alt="" width="50" height="50"> Reaction
+                        </td>
+                        <td> 80 / 100 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <img src="./images/icon-memory.svg" alt="" width="50" height="50"> Memory
+                        </td>
+                        <td> 92 / 100 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <img src="./images/icon-Verbal.svg" alt="" width="50" height="50"> Verbal
+                        </td>                   
+                        <td> 61 / 100 </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <img src="./images/icon-visual.svg" alt="" width="50" height="50"> Visual
+                        </td>
+                        <td> 73 / 100  </td>
+                    </tr>
+                 </tbody>
+            </table>
+            <button type="submit"> continue </button>
+        </div>
+    </div>
+</body>
+</html>
